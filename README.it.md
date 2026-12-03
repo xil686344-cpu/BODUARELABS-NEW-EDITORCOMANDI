@@ -4,6 +4,8 @@
 
 ![EditorComandi: comandi dentro, WAV montato fuori](docs/screenshot-editorcomandi-it.png)
 
+![Demo EditorComandi: importa, applica comandi, annulla, esporta — passo passo](docs/demo-editorcomandi-it.gif)
+
 Web app, il tuo **editor audio locale a comandi**: importa un audio, impila comandi in ordine (taglia silenzi, normalizza, fade, velocità, inverti, volume, taglia), anteprima della catena, annulla l'ultimo, esporta WAV. Tutto gira sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
