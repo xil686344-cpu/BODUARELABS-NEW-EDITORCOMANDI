@@ -4,6 +4,8 @@
 
 ![EditorComandi: Befehle rein, geschnittenes WAV raus](docs/screenshot-editorcomandi-de.png)
 
+![EditorComandi-Demo: importieren, Befehle, zurücknehmen, exportieren — Schritt für Schritt](docs/demo-editorcomandi-de.gif)
+
 Web-App, dein **befehlsbasierter Audio-Editor lokal**: Audio importieren, Befehle stapeln (Stille schneiden, normalisieren, Fades, Tempo, umkehren, Lautstärke, schneiden), Kette anhören, letzten zurücknehmen, als WAV exportieren. Alles läuft auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen
