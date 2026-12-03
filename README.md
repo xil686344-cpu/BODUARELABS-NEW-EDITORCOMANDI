@@ -4,6 +4,8 @@
 
 ![EditorComandi: commands in, edited WAV out](docs/screenshot-editorcomandi-en.png)
 
+![EditorComandi demo: import, apply commands, undo, export — step by step](docs/demo-editorcomandi-en.gif)
+
 Web app, your **local command-based audio editor**: import an audio, stack commands in order (trim silence, normalize, fades, speed, reverse, volume, cut), preview the chain, undo the last one, export WAV. All processing runs on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
