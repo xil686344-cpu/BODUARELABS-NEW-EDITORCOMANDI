@@ -1,0 +1,15 @@
+{
+  "name": "★ EditorComandi",
+  "short_name": "EditorComandi",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#166534",
+  "theme_color": "#166534",
+  "icons": [
+   {
+    "src": "icon.svg",
+    "sizes": "any",
+    "type": "image/svg+xml"
+   }
+  ]
+}
